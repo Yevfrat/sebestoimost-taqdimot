@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Затраты и себестоимость — греческая презентация</title>
+<meta name="claude:search" content="Интерактивная презентация на русском о современных системах учёта затрат и калькуляции себестоимости. Слайды в светлом древнегреческом стиле с 3D-сценами, анимациями, проводками и викториной. Пример — вымышленная гончарная мастерская. Листается стрелками.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="owl" viewBox="0 0 64 70">
+    <path d="M8 66h48" stroke="#55742f" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M10 8 22 15c6-3 14-3 20 0L54 8l-3 17c4 7 5 16 2 24-4 10-12 15-21 15S15 59 11 49c-3-8-2-17 2-24z" fill="#9a5b34"/>
+    <path d="M32 34c10 0 15 8 15 16 0 7-7 12-15 12s-15-5-15-12c0-8 5-16 15-16z" fill="#f1ddb4"/>
+    <path d="M22 45l4 4 4-4M34 45l4 4 4-4M28 53l4 4 4-4" stroke="#b4512d" stroke-width="2" fill="none"/>
+    <circle cx="22" cy="27" r="11" fill="#fff" stroke="#b28a2c" stroke-width="3"/>
+    <circle cx="42" cy="27" r="11" fill="#fff" stroke="#b28a2c" stroke-width="3"/>
+    <ellipse cx="22" cy="27" rx="5" ry="5" fill="#1f2b3a"><animate attributeName="ry" values="5;5;.6;5" keyTimes="0;.92;.96;1" dur="4.6s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="42" cy="27" rx="5" ry="5" fill="#1f2b3a"><animate attributeName="ry" values="5;5;.6;5" keyTimes="0;.92;.96;1" dur="4.6s" repeatCount="indefinite"/></ellipse>
+    <path d="M32 31l-4 6 4 5 4-5z" fill="#d79a22"/>
+  </symbol>
+  <symbol id="amph" viewBox="0 0 60 90">
+    <path d="M22 4h16v5h-3v13c10 5 17 13 17 25 0 15-10 25-15 34h4v6H19v-6h4C18 72 8 62 8 47c0-12 7-20 17-25V9h-3z" fill="#b4512d"/>
+    <path d="M25 14C10 16 9 30 13 38M35 14c15 2 16 16 12 24" stroke="#b4512d" stroke-width="4" fill="none"/>
+    <path d="M9 44h42v9H9z" fill="#1f2b3a"/>
+    <path d="M13 51v-5h6v5h6v-5h6v5h6v-5h6v5h4" stroke="#e9b98f" stroke-width="1.6" fill="none"/>
+  </symbol>
+</svg>
+
+<div id="viewport">
+<div id="stage">
+  <div class="meander top"></div>
+
+  <header id="topbar">
+    <div id="section-name"></div>
+    <div id="mini-temple"></div>
+  </header>
+
+  <main id="slides">
+
+  <!-- 0. Титул -->
+  <section class="slide title" data-title="Титульный слайд" data-sec="0" data-scene="temple">
+    <div class="kicker" data-in style="--i:0">Управленческий учёт</div>
+    <h1 data-in style="--i:1">Современные системы учёта затрат и калькуляции себестоимости продукции</h1>
+    <div class="stage3d" data-holder><div class="fallback">Храм себестоимости</div></div>
+    <div class="hint">Листать: <kbd>→</kbd> или <kbd>пробел</kbd> &nbsp; Весь экран: <kbd>F</kbd> &nbsp; Все слайды: <kbd>M</kbd></div>
+  </section>
+
+  <!-- 1. План -->
+  <section class="slide" data-title="План: шесть колонн" data-sec="0">
+    <h1>План: шесть колонн одной темы <small>Крыша храма — себестоимость. Её держат шесть вопросов. Нажмите на колонну, чтобы перейти.</small></h1>
+    <div class="pediment" style="margin-top:14px">СЕБЕСТОИМОСТЬ ПРОДУКЦИИ</div>
+    <div class="colonnade">
+      <button class="pillar" data-jump="1" data-in style="--i:0"><span class="cap"></span><span class="shaft"><span class="num">I</span></span><span class="base"></span><span class="name">Понятие затрат и их классификация</span></button>
+      <button class="pillar" data-jump="2" data-in style="--i:1"><span class="cap"></span><span class="shaft"><span class="num">II</span></span><span class="base"></span><span class="name">Основное, вспомогательное производство и расходы периода</span></button>
+      <button class="pillar" data-jump="3" data-in style="--i:2"><span class="cap"></span><span class="shaft"><span class="num">III</span></span><span class="base"></span><span class="name">Учёт материальных затрат</span></button>
+      <button class="pillar" data-jump="4" data-in style="--i:3"><span class="cap"></span><span class="shaft"><span class="num">IV</span></span><span class="base"></span><span class="name">Учёт трудовых затрат</span></button>
+      <button class="pillar" data-jump="5" data-in style="--i:4"><span class="cap"></span><span class="shaft"><span class="num">V</span></span><span class="base"></span><span class="name">Производственные накладные расходы</span></button>
+      <button class="pillar" data-jump="6" data-in style="--i:5"><span class="cap"></span><span class="shaft"><span class="num">VI</span></span><span class="base"></span><span class="name">Методы калькулирования себестоимости</span></button>
+    </div>
+  </section>
+
+  <!-- 2. Мастерская -->
+  <section class="slide" data-title="Наш пример: мастерская Никия" data-sec="0">
+    <h1>Знакомьтесь: гончарная мастерская мастера Никия <small>Один пример на всю презентацию. Афины, один месяц работы. Деньги — драхмы.</small></h1>
+    <div class="body">
+      <div class="col w55">
+        <svg class="scene-art card" style="padding:0" viewBox="0 -60 760 620" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Гончарная мастерская у моря">
+          <rect y="-60" width="760" height="620" fill="#dceaf3"/>
+          <circle cx="650" cy="80" r="42" fill="#f2c14e"/>
+          <path d="M0 250h760v90H0z" fill="#4a86b0"/>
+          <path d="M0 262q30-10 60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0" stroke="#a9cde2" stroke-width="3" fill="none"/>
+          <path d="M0 330q200-60 420-20t340-10v260H0z" fill="#e7d3a6"/>
+          <!-- дальний храм -->
+          <g fill="#fbf5e6" stroke="#b9a474" stroke-width="2">
+            <path d="M95 190l80-34 80 34z"/><path d="M95 190h160v14H95z"/>
+            <path d="M104 204h14v62h-14zM138 204h14v62h-14zM172 204h14v62h-14zM206 204h14v62h-14zM234 204h14v62h-14z"/>
+            <path d="M90 266h170v12H90z"/>
+          </g>
+          <!-- олива -->
+          <g class="sway"><path d="M700 395c-6-50 4-75-12-105" stroke="#7a5a38" stroke-width="14" fill="none"/><ellipse cx="682" cy="262" rx="62" ry="44" fill="#6f8d45"/><ellipse cx="722" cy="290" rx="42" ry="30" fill="#819f54"/></g>
+          <!-- печь -->
+          <circle class="smoke" cx="490" cy="160" r="20" fill="#cfc6b6"/>
+          <circle class="smoke" style="animation-delay:1.1s" cx="486" cy="160" r="17" fill="#cfc6b6"/>
+          <circle class="smoke" style="animation-delay:2.2s" cx="496" cy="160" r="22" fill="#cfc6b6"/>
+          <path d="M468 214v-42h48v42" fill="#8f4a2b"/>
+          <path d="M392 420V300c0-60 44-96 100-96s100 36 100 96v120z" fill="#c06a43" stroke="#8f4a2b" stroke-width="5"/>
+          <path d="M392 300h200M392 344h200M430 250h126M450 300v44M530 300v44M492 250v50" stroke="#8f4a2b" stroke-width="3" opacity=".6"/>
+          <path d="M448 420v-44c0-24 20-42 44-42s44 18 44 42v44z" fill="#3b2318"/>
+          <path class="flame" d="M462 420c-4-22 14-26 12-48 18 14 22 30 14 48z" fill="#f29a2e"/>
+          <path class="flame" d="M488 420c-6-30 16-34 8-62 24 18 28 42 16 62z" fill="#f6c53c"/>
+          <path class="flame" d="M510 420c-2-18 10-22 12-38 12 14 14 26 6 38z" fill="#f29a2e"/>
+          <!-- гончарный круг -->
+          <path d="M150 440l24-50h52l24 50" stroke="#7a5a38" stroke-width="10" fill="none"/>
+          <ellipse cx="200" cy="385" rx="86" ry="18" fill="#8d6b45"/>
+          <ellipse class="spin" cx="200" cy="385" rx="74" ry="13" fill="none" stroke="#f0dcae" stroke-width="4" stroke-dasharray="18 12"/>
+          <path d="M172 382c-22-30-8-58 10-66v-22h-8v-8h52v8h-8v22c18 8 32 36 10 66z" fill="#b9886a"/>
+          <ellipse class="spin" cx="200" cy="336" rx="33" ry="6" fill="none" stroke="#e9c9ad" stroke-width="3" stroke-dasharray="14 16"/>
+          <!-- готовые изделия -->
+          <use href="#amph" x="278" y="352" width="64" height="96"/>
+          <use href="#amph" x="326" y="376" width="52" height="78"/>
+          <use href="#amph" x="610" y="360" width="62" height="93"/>
+          <g fill="#b4512d"><path d="M40 420q28 30 56 0z"/><path d="M64 440h8v14h12v5H52v-5h12z"/><path d="M36 420h64v-6H36z"/></g>
+        </svg>
+      </div>
+      <div class="col w45">
+        <div class="stat-row">
+          <div class="card terra-top" data-in style="--i:0"><div class="big-num">100</div><p>амфор в месяц</p></div>
+          <div class="card blue-top" data-in style="--i:1"><div class="big-num aegean">200</div><p>чаш в месяц</p></div>
+        </div>
+        <div class="card" data-in style="--i:2">
+          <ul class="clean">
+            <li><b>Глина и краска:</b> 30 др. на амфору, 10 др. на чашу</li>
+            <li><b>Работа гончара:</b> 20 др. за амфору, 10 др. за чашу</li>
+            <li><b>Общие расходы мастерской:</b> 2 400 др. в месяц</li>
+          </ul>
+        </div>
+        <div class="card olive-top" data-step="1"><h3>Главный вопрос Никия</h3><p>Сколько на самом деле стоит сделать <b>одну амфору</b>? Без этого нельзя назначить цену и узнать прибыль.</p></div>
+        <div class="owl-tip" data-step="1"><svg><use href="#owl"/></svg><p><em>Проще говоря</em>Себестоимость — это «сколько нам самим обошлась вещь».</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Три понятия -->
+  <section class="slide" data-title="Затраты, себестоимость, расходы" data-sec="1" data-scene="amphora">
+    <h1>Затраты, себестоимость, расходы — в чём разница?</h1>
+    <div class="body">
+      <div class="col w55">
+        <div class="chain">
+          <div class="card" data-in style="--i:0"><div class="letter">1</div><div><h3>Затраты</h3><p>Ресурсы, которые мы <b>потратили ради пользы в будущем</b>.<br>Купили глину — она лежит на складе.</p></div></div>
+          <div class="card terra-top" data-step="1"><div class="letter">2</div><div><h3>Себестоимость</h3><p>Все затраты на производство продукции <b>в деньгах</b>.<br>Амфора «впитала» глину, труд и долю общих расходов.</p></div></div>
+          <div class="card blue-top" data-step="2"><div class="letter">3</div><div><h3>Расходы</h3><p>Затраты, которые <b>уменьшают прибыль этого периода</b>.<br>Амфору продали — её себестоимость стала расходом.</p></div></div>
+        </div>
+        <div class="owl-tip" data-step="3"><svg><use href="#owl"/></svg><p><em>Проще говоря</em>Затраты — мы вложили. Себестоимость — это вложение внутри вещи. Расход — вещь ушла к покупателю.</p></div>
+      </div>
+      <div class="col w45"><div class="stage3d grow" data-holder><div class="fallback">Монеты затрат складываются в амфору</div></div></div>
+    </div>
+  </section>
+
+  <!-- 4. Классификация -->
+  <section class="slide" data-title="Классификация затрат" data-sec="1">
+    <h1>Классификация затрат по разным признакам <small>Одну и ту же затрату можно положить на разные «полочки» — зависит от того, какой вопрос мы задаём.</small></h1>
+    <div class="class-grid">
+      <div class="card" data-in style="--i:0"><div class="by">По экономическим элементам</div><h3>Что именно потрачено?</h3><p>материалы · труд · соц. отчисления · амортизация · прочие</p><div class="ex">Дрова и глина — это «материалы»</div></div>
+      <div class="card terra-top" data-in style="--i:1"><div class="by">По статьям калькуляции</div><h3>На что и где потрачено?</h3><p>сырьё · топливо · зарплата рабочих · общепроизводственные расходы</p><div class="ex">Дрова — статья «топливо для печи»</div></div>
+      <div class="card blue-top" data-in style="--i:2"><div class="by">По способу отнесения</div><h3>Прямые и косвенные</h3><p>Можно ли сразу назвать изделие, на которое ушла затрата?</p><div class="ex">Глина — прямая, дрова общей печи — косвенные</div></div>
+      <div class="card olive-top" data-in style="--i:3"><div class="by">По зависимости от объёма</div><h3>Переменные и постоянные</h3><p>Растёт ли сумма, когда делаем больше изделий?</p><div class="ex">Глина растёт, аренда не меняется</div></div>
+      <div class="card" data-in style="--i:4"><div class="by">По роли в производстве</div><h3>Основные и накладные</h3><p>Создаёт ли затрата сам продукт или обслуживает производство?</p><div class="ex">Гончар — основные, надзиратель — накладные</div></div>
+      <div class="card terra-top" data-in style="--i:5"><div class="by">По периоду признания</div><h3>На продукт и на период</h3><p>Входит в себестоимость изделия или сразу в расходы месяца?</p><div class="ex">Краска — в амфоре, доставка покупателю — расход периода</div></div>
+    </div>
+    <div class="owl-tip" data-step="1"><svg><use href="#owl"/></svg><p><em>Для управленческих решений есть ещё</em>релевантные и нерелевантные, невозвратные, альтернативные, регулируемые и нерегулируемые затраты.</p></div>
+  </section>
+
+  <!-- 5. Экономические элементы -->
+  <section class="slide" data-title="Пять экономических элементов" data-sec="1" data-scene="drums">
+    <h1>Колонна затрат: пять экономических элементов <small>Так группирует производственные затраты Положение о составе затрат (постановление КМ РУз № 54 от 05.02.1999, с изменениями).</small></h1>
+    <div class="body">
+      <div class="col w60">
+        <div class="card">
+          <table>
+            <tr><th>Элемент</th><th>У Никия это</th><th class="num">Драхм</th></tr>
+            <tr data-step="1"><td><b>1. Материальные затраты</b><br><small>за вычетом возвратных отходов</small></td><td>глина, краска, дрова, материалы для ремонта</td><td class="num">5 700</td></tr>
+            <tr data-step="2"><td><b>2. Оплата труда</b> <small>производственная</small></td><td>гончары, надзиратель, ремонтник</td><td class="num">4 625</td></tr>
+            <tr data-step="3"><td><b>3. Соц. отчисления</b></td><td>социальный налог 12%</td><td class="num">555</td></tr>
+            <tr data-step="4"><td><b>4. Амортизация</b></td><td>износ печи и круга</td><td class="num">500</td></tr>
+            <tr data-step="5"><td><b>5. Прочие затраты</b></td><td>аренда мастерской</td><td class="num">500</td></tr>
+            <tr class="total" data-step="6"><td colspan="2">Производственная себестоимость за месяц</td><td class="num">11 880</td></tr>
+          </table>
+        </div>
+        <div class="owl-tip" data-step="6"><svg><use href="#owl"/></svg><p><em>Проще говоря</em>Элементы — это «что потратили?». Поэтому 240 др. вспомогательной мастерской тоже разложены: материалы 100, труд 125, налог 15.</p></div>
+      </div>
+      <div class="col w40"><div class="stage3d grow" data-holder><div class="fallback">Колонна из пяти блоков</div></div></div>
+    </div>
+  </section>
+
+  <!-- 6. Прямые и косвенные -->
+  <section class="slide" data-title="Прямые и косвенные: игра" data-sec="1">
+    <h1>Прямые или косвенные? Разложим по амфорам <small>Сначала спросите аудиторию, потом нажмите на карточку (или клавишу →).</small></h1>
+    <div class="chips" id="chips" style="margin-top:20px">
+      <button class="chip" data-bin="d">Глина на амфору</button>
+      <button class="chip" data-bin="i">Дрова для общей печи</button>
+      <button class="chip" data-bin="d">Сдельная плата гончару</button>
+      <button class="chip" data-bin="i">Жалованье надзирателя</button>
+      <button class="chip" data-bin="d">Краска для росписи</button>
+      <button class="chip" data-bin="i">Аренда мастерской</button>
+      <button class="chip" data-bin="i">Износ печи</button>
+    </div>
+    <div class="bins">
+      <div class="card terra-top bin">
+        <svg viewBox="0 0 60 90" width="64" height="96"><use href="#amph"/></svg>
+        <h3>Прямые</h3><p>Сразу видно, на какое изделие</p>
+        <ul data-list="d"></ul>
+      </div>
+      <div class="card blue-top bin">
+        <svg viewBox="0 0 60 90" width="64" height="96" style="filter:hue-rotate(185deg) saturate(.8)"><use href="#amph"/></svg>
+        <h3>Косвенные</h3><p>Общие для всех — потом делим по базе</p>
+        <ul data-list="i"></ul>
+      </div>
+    </div>
+    <div class="owl-tip"><svg><use href="#owl"/></svg><p><em>Подсказка</em>Можно ли без расчётов сказать, на какую вещь это потрачено? Да — прямые. Нет — косвенные.</p></div>
+  </section>
+
+  <!-- 7. Переменные и постоянные -->
+  <section class="slide" data-title="Переменные и постоянные" data-sec="1">
+    <h1>Что будет с себестоимостью, если делать больше амфор?</h1>
+    <div class="body">
+      <div class="col w45">
+        <div class="card">
+          <h3>Амфор в месяц: <span id="q-val" class="terra">100</span></h3>
+          <input type="range" id="q" min="20" max="200" value="100" step="1" aria-label="Количество амфор">
+          <p><b class="terra">Переменные:</b> 52,40 др. на каждую амфору (глина, работа, соцналог)</p>
+          <p><b class="aegean">Постоянные:</b> 1 200 др. в месяц (накладные амфорного участка)</p>
+        </div>
+        <div class="readout">
+          <div class="card blue-top"><span>Всего затрат</span><b id="q-total">6 440</b></div>
+          <div class="card terra-top"><span>На 1 амфору</span><b id="q-unit" class="terra">64,40</b></div>
+        </div>
+        <div class="owl-tip"><svg><use href="#owl"/></svg><p><em>Проще говоря</em>Постоянные затраты делятся на все амфоры: чем их больше, тем дешевле каждая.</p></div>
+      </div>
+      <div class="col w55">
+        <div class="card grow" style="padding:10px 14px"><svg class="chart" id="chart-total" viewBox="0 0 760 270"></svg></div>
+        <div class="card terra-top grow" style="padding:10px 14px"><svg class="chart" id="chart-unit" viewBox="0 0 760 270"></svg></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Три хозяйства -->
+  <section class="slide" data-title="Три части одной мастерской" data-sec="2" data-scene="workshops">
+    <h1>Три части учёта одной мастерской <small>Основное производство, вспомогательное производство и расходы периода учитывают отдельно.</small></h1>
+    <div class="body">
+      <div class="col w40">
+        <div class="card terra-top" data-step="1"><h3>Основное производство <span class="acc t">2010</span></h3><p>Делает то, что продаём: амфоры и чаши. Сюда собирают прямые затраты, а в конце месяца — долю накладных.</p></div>
+        <div class="card blue-top" data-step="2"><h3>Вспомогательное <span class="acc">2310</span></h3><p>Помогает основному: возит глину, чинит круг и печь. Его затраты потом передают в основное производство или в накладные.</p></div>
+        <div class="card olive-top" data-step="3"><h3>Расходы периода <span class="acc o">9410–9430</span></h3><p>Реализация, управление, прочие операционные расходы. <b>В себестоимость амфоры не входят.</b></p></div>
+      </div>
+      <div class="col w60">
+        <div class="stage3d grow" data-holder><div class="fallback">Потоки затрат между тремя мастерскими</div></div>
+        <div class="owl-tip"><svg><use href="#owl"/></svg><p><em>Проще говоря</em>2010 — кто делает товар, 2310 — кто ему помогает, 94xx — кто продаёт и управляет.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Поток по счетам -->
+  <section class="slide" data-title="Путь затрат по счетам" data-sec="2">
+    <h1>Путь затрат по счетам: от склада до прибыли <small>План счетов РУз (НСБУ № 21). Нажимайте → и следите за стрелками.</small></h1>
+    <div class="card grow" style="margin-top:12px; min-height:0; padding:8px 12px">
+      <svg class="flow" viewBox="0 0 1450 500">
+        <defs>
+          <marker id="arrow" markerWidth="5" markerHeight="5" refX="3.6" refY="2.5" orient="auto"><path d="M0 0L5 2.5 0 5z" fill="#1d5f93"/></marker>
+          <marker id="arrow-g" markerWidth="5" markerHeight="5" refX="3.6" refY="2.5" orient="auto"><path d="M0 0L5 2.5 0 5z" fill="#55742f"/></marker>
+        </defs>
+        <g class="st" data-flow="1"><path class="edge" d="M212 58C340 58 400 92 512 98"/><path class="edge" d="M212 158C340 158 400 134 512 134"/><path class="edge" d="M212 255C360 255 390 178 512 170"/></g>
+        <g class="st" data-flow="2"><path class="edge" d="M212 175C290 200 270 330 342 340"/><path class="edge" d="M212 280C270 300 270 366 342 370"/><path class="edge" d="M212 425C360 450 480 450 612 440"/></g>
+        <g class="st" data-flow="3"><path class="edge" d="M466 308C470 260 530 270 570 218"/><path class="edge" d="M740 388V220"/></g>
+        <g class="st" data-flow="4"><path class="edge" d="M802 135H932"/></g>
+        <g class="st" data-flow="5"><path class="edge" d="M1152 135H1232"/></g>
+        <g class="st" data-flow="6"><path class="edge green" d="M1340 182V322"/><path class="edge green" d="M1142 430C1190 430 1190 392 1232 392"/></g>
+
+        <g class="node"><rect x="10" y="22" width="200" height="74" rx="10"/><text class="n" x="110" y="56">1010</text><text x="110" y="82">Материалы</text></g>
+        <g class="node"><rect x="10" y="126" width="200" height="74" rx="10"/><text class="n" x="110" y="160">6710</text><text x="110" y="186">Зарплата</text></g>
+        <g class="node"><rect x="10" y="226" width="200" height="74" rx="10"/><text class="n" x="110" y="260">6520</text><text x="110" y="286">Социальный налог</text></g>
+        <g class="node"><rect x="10" y="388" width="200" height="74" rx="10"/><text class="n" x="110" y="422">0230</text><text x="110" y="448">Износ оборудования</text></g>
+
+        <g class="node main"><rect x="520" y="60" width="280" height="155" rx="14"/><text class="n" x="660" y="118" style="font-size:46px">2010</text><text x="660" y="158">Основное производство</text><text x="660" y="188">амфоры и чаши</text></g>
+        <g class="node"><rect x="348" y="310" width="236" height="88" rx="10"/><text class="n" x="466" y="346">2310</text><text x="466" y="376">Вспомогательное</text></g>
+        <g class="node"><rect x="620" y="392" width="240" height="88" rx="10"/><text class="n" x="740" y="428">2510</text><text x="740" y="458">Общепроизводственные</text></g>
+        <g class="node"><rect x="940" y="90" width="210" height="90" rx="10"/><text class="n" x="1045" y="128">2810</text><text x="1045" y="158">Готовая продукция</text></g>
+        <g class="node"><rect x="1240" y="90" width="200" height="90" rx="10"/><text class="n" x="1340" y="128">9110</text><text x="1340" y="158">Себест. продаж</text></g>
+        <g class="node period"><rect x="900" y="386" width="240" height="94" rx="10"/><text class="n" x="1020" y="422">94xx</text><text x="1020" y="452">Расходы периода</text></g>
+        <g class="node period"><rect x="1240" y="330" width="200" height="120" rx="10"/><text class="n" x="1340" y="376">9910</text><text x="1340" y="408">Финансовый</text><text x="1340" y="432">результат</text></g>
+      </svg>
+    </div>
+    <div class="owl-tip" style="min-height:92px"><svg><use href="#owl"/></svg><p id="flow-text"></p></div>
+  </section>
+
+  <!-- 10. Материалы: цикл -->
+  <section class="slide" data-title="Учёт материальных затрат" data-sec="3">
+    <h1>Материальные затраты: путь глины <small>Каждое движение материала подтверждается документом и проводкой.</small></h1>
+    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:22px">
+      <div class="card" data-in style="--i:0"><h3>1. Купили</h3><p>Договор, счёт-фактура, накладная поставщика.</p><p style="margin-top:14px"><span class="acc">Дт 1010</span> <span class="acc t">Кт 6010</span></p></div>
+      <div class="card blue-top" data-step="1"><h3>2. Приняли на склад</h3><p>Приходный ордер, карточка складского учёта: сколько, по какой цене.</p><p style="margin-top:14px">Учитываем в <b>кг и в деньгах</b></p></div>
+      <div class="card terra-top" data-step="2"><h3>3. Отпустили в работу</h3><p>Лимитно-заборная карта или требование-накладная.</p><p style="margin-top:14px"><span class="acc">Дт 2010, 2310, 2510</span> <span class="acc t">Кт 1010</span></p></div>
+      <div class="card olive-top" data-step="3"><h3>4. Вернули отходы</h3><p>Пригодные обрезки глины возвращают на склад — затраты уменьшаются.</p><p style="margin-top:14px"><span class="acc">Дт 1010</span> <span class="acc t">Кт 2010</span></p></div>
+    </div>
+    <div class="card" style="margin-top:24px" data-step="4">
+      <h3 style="text-align:center">Сколько материала ушло на самом деле?</h3>
+      <div class="formula" style="margin-top:8px"><span class="res">Расход</span><i>=</i><span>Остаток на начало</span><i>+</i><span>Поступило</span><i>−</i><span>Остаток на конец</span></div>
+      <div class="formula" style="margin-top:14px"><span class="res">250 кг</span><i>=</i><span>100 кг</span><i>+</i><span>300 кг</span><i>−</i><span>150 кг</span></div>
+    </div>
+    <div class="owl-tip" data-step="4" style="margin-top:auto"><svg><use href="#owl"/></svg><p><em>Проще говоря</em>Нет документа — нет расхода. Недостачи и порчу выявляет инвентаризация.</p></div>
+  </section>
+
+  <!-- 11. ФИФО и средняя -->
+  <section class="slide" data-title="ФИФО и средневзвешенная" data-sec="3" data-scene="clay">
+    <h1>Сколько стоит глина, ушедшая в работу? <small>Цены менялись — значит, нужен метод оценки (НСБУ № 4, МСФО (IAS) 2).</small></h1>
+    <div class="body">
+      <div class="col w40">
+        <div class="card">
+          <table>
+            <tr><th>Партия (по порядку)</th><th class="num">кг × цена</th><th class="num">Сумма</th></tr>
+            <tr><td>Остаток на начало</td><td class="num">100 × 2</td><td class="num">200</td></tr>
+            <tr><td>Первая покупка</td><td class="num">200 × 3</td><td class="num">600</td></tr>
+            <tr><td>Вторая покупка</td><td class="num">100 × 4</td><td class="num">400</td></tr>
+            <tr class="total"><td>Всего на складе</td><td class="num">400 кг</td><td class="num">1 200</td></tr>
+          </table>
+          <p style="margin-top:8px">В производство отпустили <b>250 кг</b>.</p>
+        </div>
+        <div class="btn-row">
+          <button class="choice" data-clay="start">Склад</button>
+          <button class="choice" data-clay="fifo">ФИФО</button>
+          <button class="choice" data-clay="avg">Средневзвешенная</button>
+        </div>
+        <div class="card terra-top" id="clay-result" style="min-height:150px"></div>
+      </div>
+      <div class="col w60">
+        <div class="stage3d grow" data-holder><div class="fallback">Блоки глины на складе</div></div>
+        <div class="owl-tip"><svg><use href="#owl"/></svg><p><em>Проще говоря</em>ФИФО: первым пришло — первым ушло. Средняя: всё смешали и взяли по одной цене.</p></div>
+      </div>
+    </div>
+    <p style="font-size:18px; color:var(--muted); margin-top:8px">Третий метод — по идентифицированной стоимости (для штучных дорогих материалов, например мрамора для царской статуи). ЛИФО стандарты не разрешают.</p>
+  </section>
+
+  <!-- 12. Труд: формы оплаты -->
+  <section class="slide" data-title="Учёт трудовых затрат" data-sec="4" data-scene="labor">
+    <h1>Трудовые затраты: за время или за штуки?</h1>
+    <div class="body">
+      <div class="col w45">
+        <div class="card blue-top" data-in style="--i:0"><h3>Повременная оплата</h3><p>Платят за <b>отработанное время</b>. Документ — табель учёта рабочего времени.</p><p style="margin-top:8px">Писец: 8 часов × 5 др. = <b>40 др.</b> в день</p></div>
+        <div class="card terra-top" data-step="1"><h3>Сдельная оплата</h3><p>Платят за <b>количество изделий</b>. Документ — наряд на сдельную работу.</p><p style="margin-top:8px">Гончар: 50 амфор × 20 др. = <b>1 000 др.</b></p></div>
+        <div class="card olive-top" data-step="2"><h3>Из чего состоит труд в себестоимости</h3><p>основная зарплата · дополнительная (отпускные, премии) · социальный налог</p></div>
+        <div class="owl-tip" data-step="2"><svg><use href="#owl"/></svg><p><em>Проще говоря</em>Прямой труд — кто делает амфору. Косвенный — кто следит и обслуживает.</p></div>
+      </div>
+      <div class="col w55"><div class="stage3d grow" data-holder><div class="fallback">Солнечные часы и гончарный круг</div></div></div>
+    </div>
+  </section>
+
+  <!-- 13. Расчёт зарплаты -->
+  <section class="slide" data-title="Расчёт зарплаты и проводки" data-sec="4">
+    <h1>Гончар Каллий сделал 50 амфор: кто сколько получает?</h1>
+    <div class="body">
+      <div class="col w55">
+        <div class="card grow" style="display:flex; flex-direction:column; justify-content:flex-end; gap:14px">
+          <div class="coins" style="height:440px">
+            <div data-step="1"><div class="coinbar all" style="height:440px"><b>1 000</b><div class="stack" style="--h:300px"></div><span>Начислено<br>за работу</span></div></div>
+            <div data-step="2"><div class="coinbar tax" style="height:440px"><b>120</b><div class="stack" style="--h:36px"></div><span>НДФЛ 12%<br>удержали</span></div></div>
+            <div data-step="2"><div class="coinbar net" style="height:440px"><b>880</b><div class="stack" style="--h:264px"></div><span>Каллий<br>получил на руки</span></div></div>
+            <div data-step="3"><div class="coinbar tax" style="height:440px"><b>+120</b><div class="stack" style="--h:36px"></div><span>Соцналог 12%<br>платит мастерская</span></div></div>
+            <div data-step="4"><div class="coinbar all" style="height:440px"><b>1 120</b><div class="stack" style="--h:336px"></div><span>Всего стоит<br>мастерской</span></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col w45">
+        <div class="card">
+          <table>
+            <tr><th>Проводка</th><th>Что произошло</th><th class="num">Др.</th></tr>
+            <tr data-step="1"><td><span class="acc">Дт 2010</span> <span class="acc t">Кт 6710</span></td><td>начислена зарплата</td><td class="num">1 000</td></tr>
+            <tr data-step="2"><td><span class="acc">Дт 6710</span> <span class="acc t">Кт 6410</span></td><td>удержан НДФЛ</td><td class="num">120</td></tr>
+            <tr data-step="3"><td><span class="acc">Дт 2010</span> <span class="acc t">Кт 6520</span></td><td>социальный налог</td><td class="num">120</td></tr>
+            <tr data-step="4"><td><span class="acc">Дт 6710</span> <span class="acc t">Кт 5010</span></td><td>выдано из кассы</td><td class="num">880</td></tr>
+          </table>
+        </div>
+        <div class="owl-tip" data-step="4"><svg><use href="#owl"/></svg><p><em>Проще говоря</em>НДФЛ платит работник из своей зарплаты. Социальный налог — мастерская, сверх зарплаты.</p></div>
+        <p style="font-size:18px; color:var(--muted)">Ставки Узбекистана: НДФЛ — 12%, социальный налог — 12% (для бюджетных организаций — 25%).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 14. Накладные -->
+  <section class="slide" data-title="Производственные накладные расходы" data-sec="5">
+    <h1>Производственные накладные расходы <small>Нужны для всех изделий сразу: нельзя взвесить, сколько аренды «ушло» в одну амфору.</small></h1>
+    <div class="body">
+      <div class="col w50">
+        <div class="card donut-wrap">
+          <svg class="donut" viewBox="0 0 270 270" id="donut"></svg>
+          <ul class="legend grow">
+            <li><i style="background:#b4512d"></i>Дрова для печи<b>600</b></li>
+            <li><i style="background:#1d5f93"></i>Надзиратель (с соцналогом)<b>560</b></li>
+            <li><i style="background:#b28a2c"></i>Износ печи и круга<b>500</b></li>
+            <li><i style="background:#55742f"></i>Аренда мастерской<b>500</b></li>
+            <li><i style="background:#8a6a9e"></i>Вспомогательная мастерская<b>240</b></li>
+            <li style="border-top:2px solid var(--sand); padding-top:8px"><b style="margin-left:0; padding:0">Итого</b><b>2 400</b></li>
+          </ul>
+        </div>
+        <div class="card blue-top" data-step="1"><p>Накапливают по <span class="acc">Дт 2510</span>, в конце месяца списывают: <span class="acc">Дт 2010</span> <span class="acc t">Кт 2510</span></p></div>
+        <div class="owl-tip" data-step="3"><svg><use href="#owl"/></svg><p><em>Проще говоря</em>Накладные — общий пирог. База распределения — правило, по которому его режут.</p></div>
+      </div>
+      <div class="col w50">
+        <div class="card terra-top" data-step="2">
+          <h3>Ставка распределения</h3>
+          <div class="formula"><span class="res">Ставка</span><i>=</i><span>Накладные</span><i>÷</i><span>База</span></div>
+          <p style="margin-top:10px">Пример по зарплате: 2 400 ÷ 4 000 = <b>0,6 драхмы накладных на 1 драхму зарплаты</b>.</p>
+        </div>
+        <div class="card" data-step="3">
+          <h3>Какие базы бывают?</h3>
+          <table>
+            <tr><th>База</th><th class="num">Амфоры</th><th class="num">Чаши</th></tr>
+            <tr><td>Зарплата гончаров, др.</td><td class="num">2 000</td><td class="num">2 000</td></tr>
+            <tr><td>Часы гончарного круга</td><td class="num">300</td><td class="num">100</td></tr>
+            <tr><td>Прямые материалы, др.</td><td class="num">3 000</td><td class="num">2 000</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 15. Клепсидра -->
+  <section class="slide" data-title="Клепсидра: распределяем накладные" data-sec="5" data-scene="clepsydra">
+    <h1>Водяные часы Никия: делим 2 400 драхм накладных <small>Воды всегда одинаково — меняется только правило, по которому она делится.</small></h1>
+    <div class="btn-row" style="margin-top:14px">
+      <button class="choice" data-base="wage">По зарплате гончаров</button>
+      <button class="choice" data-base="hours">По часам гончарного круга</button>
+      <button class="choice" data-base="mat">По прямым материалам</button>
+    </div>
+    <div class="body">
+      <div class="col w55"><div class="stage3d grow" data-holder><div class="fallback">Вода перетекает в два сосуда</div></div></div>
+      <div class="col w45">
+        <div class="card">
+          <table>
+            <tr><th>На 1 изделие, др.</th><th class="num">Амфора</th><th class="num">Чаша</th></tr>
+            <tr><td>Материалы</td><td class="num">30,00</td><td class="num">10,00</td></tr>
+            <tr><td>Зарплата</td><td class="num">20,00</td><td class="num">10,00</td></tr>
+            <tr><td>Социальный налог 12%</td><td class="num">2,40</td><td class="num">1,20</td></tr>
+            <tr><td><b class="aegean">Накладные</b></td><td class="num" id="ovh-a">12,00</td><td class="num" id="ovh-c">6,00</td></tr>
+            <tr class="total"><td>Себестоимость</td><td class="num" id="cost-a">64,40</td><td class="num" id="cost-c">27,20</td></tr>
+          </table>
+        </div>
+        <div class="card blue-top"><p id="base-text"></p></div>
+        <div class="owl-tip"><svg><use href="#owl"/></svg><p><em>Главный вывод</em>Выбрали другую базу — получили другую себестоимость и, возможно, другую цену!</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 16. Карта методов -->
+  <section class="slide" data-title="Карта методов калькулирования" data-sec="6">
+    <h1>Методы калькулирования себестоимости</h1>
+    <div class="pediment" style="margin-top:8px">Калькуляция — расчёт себестоимости единицы продукции</div>
+    <div class="method-cols">
+      <div class="card" data-in style="--i:0"><h3>Что считаем? (объект учёта)</h3>
+        <div class="method-item"><b>Позаказный</b><span>каждый заказ отдельно</span></div>
+        <div class="method-item"><b>Попроцессный</b><span>массовый однородный выпуск</span></div>
+        <div class="method-item"><b>Попередельный</b><span>по стадиям производства</span></div>
+      </div>
+      <div class="card terra-top" data-step="1"><h3>Сколько затрат включаем?</h3>
+        <div class="method-item"><b>Полная себестоимость</b><span>все производственные затраты</span></div>
+        <div class="method-item"><b>Директ-костинг</b><span>только переменные</span></div>
+      </div>
+      <div class="card blue-top" data-step="2"><h3>Как контролируем?</h3>
+        <div class="method-item"><b>Фактический</b><span>считаем после, по факту</span></div>
+        <div class="method-item"><b>Нормативный</b><span>норма + отклонения</span></div>
+        <div class="method-item"><b>Стандарт-кост</b><span>стандарт задан заранее</span></div>
+      </div>
+      <div class="card olive-top" data-step="3"><h3>Современные системы</h3>
+        <div class="method-item"><b>ABC</b><span>накладные по видам деятельности</span></div>
+        <div class="method-item"><b>Таргет- и кайдзен-костинг</b><span>цель от рынка и постоянное улучшение</span></div>
+        <div class="method-item"><b>Жизненный цикл · JIT</b><span>затраты от идеи до утилизации; минимум запасов</span></div>
+      </div>
+    </div>
+    <div class="owl-tip" data-step="3"><svg><use href="#owl"/></svg><p><em>Проще говоря</em>Методы не враги друг другу: на одном предприятии обычно сочетают несколько.</p></div>
+  </section>
+
+  <!-- 17. Калькуляция амфоры -->
+  <section class="slide" data-title="Калькуляция одной амфоры" data-sec="6" data-scene="fill">
+    <h1>Калькуляция одной амфоры <small>Это «чек» изделия: все производственные затраты по статьям.</small></h1>
+    <div class="body">
+      <div class="col w55">
+        <div class="card">
+          <table style="font-size:24px">
+            <tr><th>Статья калькуляции</th><th>Откуда взяли</th><th class="num">Драхм</th></tr>
+            <tr data-step="1"><td><b>Прямые материалы</b></td><td>глина и краска</td><td class="num">30,00</td></tr>
+            <tr data-step="2"><td><b>Прямая зарплата</b></td><td>сдельно за 1 амфору</td><td class="num">20,00</td></tr>
+            <tr data-step="3"><td><b>Социальный налог</b></td><td>12% от 20,00</td><td class="num">2,40</td></tr>
+            <tr data-step="4"><td><b>Накладные</b></td><td>0,6 × 20,00</td><td class="num">12,00</td></tr>
+            <tr class="total" data-step="5"><td colspan="2">Производственная себестоимость амфоры</td><td class="num">64,40</td></tr>
+          </table>
+        </div>
+        <div class="card olive-top" data-step="6"><p>Доставка покупателю и жалованье писца — это <b>расходы периода</b>. В амфору их не кладём: они уменьшают прибыль всей мастерской за месяц.</p></div>
+        <div class="owl-tip" data-step="6"><svg><use href="#owl"/></svg><p><em>Ответ для Никия</em>Амфора обходится в 64,40 драхмы. Продавать дешевле — терять деньги.</p></div>
+      </div>
+      <div class="col w45"><div class="stage3d grow" data-holder><div class="fallback">Амфора наполняется затратами</div></div></div>
+    </div>
+  </section>
+
+  <!-- 18. Позаказный и попередельный -->
+  <section class="slide" data-title="Позаказный и попередельный" data-sec="6" data-scene="stages">
+    <h1>Позаказный и попередельный методы</h1>
+    <div class="body" style="flex:none">
+      <div class="card w50"><h3>Позаказный</h3><p>Объект — <b>отдельный заказ</b>: царь заказал огромную амфору, все затраты копим на «карточке заказа». <br>Строительство, судостроение, мебель на заказ.</p></div>
+      <div class="card terra-top w50"><h3>Попередельный</h3><p>Объект — <b>стадия (передел)</b>: 100 одинаковых амфор проходят этапы, затраты нарастают.<br>Цемент, текстиль, металлургия, пищевая отрасль.</p></div>
+    </div>
+    <div class="stage3d grow" data-holder style="margin-top:10px"><div class="fallback">Четыре стадии изготовления амфоры</div></div>
+    <div class="owl-tip"><svg><use href="#owl"/></svg><p><em>Проще говоря</em>Штучная вещь — считаем по заказу. Поток одинаковых вещей — считаем по стадиям.</p></div>
+  </section>
+
+  <!-- 19. Нормативный и стандарт-кост -->
+  <section class="slide" id="slide-standard" data-title="Нормативный метод и стандарт-кост" data-sec="6">
+    <h1>Нормативный метод и стандарт-кост: план против факта</h1>
+    <div class="body">
+      <div class="col w55">
+        <div class="card">
+          <table>
+            <tr><th>На 1 амфору</th><th class="num">Норма</th><th class="num">Факт</th><th class="num">Отклонение</th></tr>
+            <tr><td>Материалы</td><td class="num">30,00</td><td class="num"><span data-step="1">33,00</span></td><td class="num"><span data-step="2" class="terra"><b class="terra">+3,00</b></span></td></tr>
+            <tr><td>Зарплата</td><td class="num">20,00</td><td class="num"><span data-step="1">19,00</span></td><td class="num"><span data-step="2"><b class="olive">−1,00</b></span></td></tr>
+            <tr><td>Социальный налог</td><td class="num">2,40</td><td class="num"><span data-step="1">2,28</span></td><td class="num"><span data-step="2"><b class="olive">−0,12</b></span></td></tr>
+            <tr><td>Накладные</td><td class="num">12,00</td><td class="num"><span data-step="1">12,00</span></td><td class="num"><span data-step="2">0</span></td></tr>
+            <tr class="total"><td>Итого</td><td class="num">64,40</td><td class="num"><span data-step="1">66,28</span></td><td class="num"><span data-step="2"><b class="terra">+1,88</b></span></td></tr>
+          </table>
+        </div>
+        <div class="card blue-top" data-step="3">
+          <p><b>Нормативный метод:</b> факт = норма ± отклонения ± изменения норм.</p>
+          <p style="margin-top:6px"><b>Стандарт-кост:</b> продукцию оценивают по стандарту, а отклонения относят на финансовый результат.</p>
+        </div>
+      </div>
+      <div class="col w45">
+        <div class="card terra-top" data-step="2">
+          <h3>Где «болит»?</h3>
+          <div class="gauge-row"><span class="lab">Глина: норма</span><span class="bar"><i style="--w:83%"></i></span><b>10 кг</b></div>
+          <div class="gauge-row"><span class="lab">Глина: факт</span><span class="bar"><i class="bad" style="--w:92%"></i></span><b>11 кг</b></div>
+          <div class="gauge-row"><span class="lab">Труд: норма</span><span class="bar"><i style="--w:80%"></i></span><b>3 ч</b></div>
+          <div class="gauge-row"><span class="lab">Труд: факт</span><span class="bar"><i style="--w:76%"></i></span><b>2,85 ч</b></div>
+        </div>
+        <div class="card" data-step="3"><p><b>Причина:</b> новая глина трескается при обжиге. <b>Решение:</b> проверить поставщика.</p></div>
+        <div class="owl-tip" data-step="3"><svg><use href="#owl"/></svg><p><em>Проще говоря</em>Норма — обещание, факт — то, что случилось. Разница показывает, где искать проблему.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 20. Полная и директ-костинг -->
+  <section class="slide" id="slide-direct" data-title="Полная себестоимость и директ-костинг" data-sec="6">
+    <h1>Полная себестоимость или директ-костинг? <small>Сделали 100 амфор, продали 80 по 100 драхм, 20 остались на складе. Накладные 1 200 считаем постоянными.</small></h1>
+    <div class="body">
+      <div class="card blue-top w50" data-in style="--i:0">
+        <h3>Полная себестоимость: 64,40</h3>
+        <table>
+          <tr><td>Выручка (80 × 100)</td><td class="num">8 000</td></tr>
+          <tr><td>Себестоимость проданных (80 × 64,40)</td><td class="num">−5 152</td></tr>
+          <tr class="total"><td>Прибыль</td><td class="num">2 848</td></tr>
+          <tr><td>На складе (20 × 64,40)</td><td class="num">1 288</td></tr>
+        </table>
+      </div>
+      <div class="card terra-top w50" data-step="1">
+        <h3>Директ-костинг: 52,40</h3>
+        <table>
+          <tr><td>Выручка (80 × 100)</td><td class="num">8 000</td></tr>
+          <tr><td>Переменные затраты (80 × 52,40)</td><td class="num">−4 192</td></tr>
+          <tr><td>Постоянные затраты — все сразу</td><td class="num">−1 200</td></tr>
+          <tr class="total"><td>Прибыль</td><td class="num">2 608</td></tr>
+          <tr><td>На складе (20 × 52,40)</td><td class="num">1 048</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="card" data-step="2" style="margin-top:14px; display:flex; align-items:center; gap:24px">
+      <div id="stock-row" style="display:flex; flex-wrap:wrap; gap:2px; width:560px"></div>
+      <p class="grow">Разница прибыли <b class="terra">240 = 20 амфор × 12 драхм</b>. Это накладные, которые в первом методе «уехали на склад» вместе с амфорами.</p>
+    </div>
+    <div class="owl-tip" data-step="2"><svg><use href="#owl"/></svg><p><em>Когда что</em>Для финансовой отчётности — полная себестоимость. Для решений о цене и объёме — директ-костинг.</p></div>
+  </section>
+
+  <!-- 21. ABC -->
+  <section class="slide" data-title="ABC: накладные по делам" data-sec="6">
+    <h1>ABC-метод: накладные идут за делами <small>Сначала считаем стоимость каждого вида деятельности, потом — сколько раз изделие им «пользовалось».</small></h1>
+    <div class="body" style="flex:none">
+      <div class="card grow" data-in style="--i:0">
+        <table>
+          <tr><th>Вид деятельности</th><th class="num">Стоимость</th><th>Драйвер</th><th class="num">Ставка</th><th class="num">Амфоры</th><th class="num">Чаши</th></tr>
+          <tr data-step="1"><td><b>Обжиг в печи</b></td><td class="num">1 200</td><td>12 загрузок (9 и 3)</td><td class="num">100</td><td class="num">900</td><td class="num">300</td></tr>
+          <tr data-step="2"><td><b>Подготовка форм</b></td><td class="num">800</td><td>20 переналадок (5 и 15)</td><td class="num">40</td><td class="num">200</td><td class="num">600</td></tr>
+          <tr data-step="3"><td><b>Контроль качества</b></td><td class="num">400</td><td>40 проверок (30 и 10)</td><td class="num">10</td><td class="num">300</td><td class="num">100</td></tr>
+          <tr class="total" data-step="4"><td>Накладные всего</td><td class="num">2 400</td><td></td><td></td><td class="num">1 400</td><td class="num">1 000</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="body" style="flex:none" data-step="4">
+      <div class="card terra-top w50"><p>Амфора: 30 + 20 + 2,40 + <b>14,00</b></p><div class="big-num">66,40</div><p>по зарплате было 64,40</p></div>
+      <div class="card blue-top w50"><p>Чаша: 10 + 10 + 1,20 + <b>5,00</b></p><div class="big-num aegean">26,20</div><p>по зарплате было 27,20</p></div>
+    </div>
+    <div class="owl-tip" data-step="4" style="margin-top:auto"><svg><use href="#owl"/></svg><p><em>Проще говоря</em>Кто чаще занимает печь и мастеров, тот и платит больше. Это справедливее, чем «всем поровну по зарплате».</p></div>
+  </section>
+
+  <!-- 22. Таргет и кайдзен -->
+  <section class="slide" id="slide-target" data-title="Таргет-костинг и кайдзен" data-sec="6" data-scene="scales">
+    <h1>Таргет-костинг: цену диктует рынок <small>Соперник из Коринфа продаёт такие амфоры по 80 драхм. Никий хочет зарабатывать 20 с каждой.</small></h1>
+    <div class="body">
+      <div class="col w45">
+        <div class="card" data-step="1"><div class="formula"><span>Цена рынка 80</span><i>−</i><span>Прибыль 20</span><i>=</i><span class="res">Цель 60</span></div></div>
+        <div class="card terra-top" data-step="2"><p>Сейчас амфора стоит <b>64,40</b>. Весы Фемиды не сходятся: лишние <b class="terra">4,40 драхмы</b>.</p></div>
+        <div class="card olive-top" data-step="3">
+          <h3>Кайдзен: маленькие шаги каждый месяц</h3>
+          <div class="stairs"><div style="height:100%">64,40</div><div style="height:86%">63,20</div><div style="height:72%">62,00</div><div style="height:58%">61,10</div><div style="height:44%">60,00</div></div>
+          <p style="margin-top:4px; font-size:18px">меньше брака → дешевле краска → экономнее топка печи</p>
+        </div>
+        <div class="owl-tip" data-step="3"><svg><use href="#owl"/></svg><p><em>Проще говоря</em>Таргет-костинг ставит цель ещё до производства, кайдзен — улучшает уже идущее.</p></div>
+      </div>
+      <div class="col w55"><div class="stage3d grow" data-holder><div class="fallback">Весы: рыночная цена против себестоимости и прибыли</div></div></div>
+    </div>
+  </section>
+
+  <!-- 23. Какой метод -->
+  <section class="slide" id="slide-methods" data-title="Какой метод выбрать" data-sec="6">
+    <h1>Какой метод выбрать?</h1>
+    <div class="card grow" style="margin-top:14px; min-height:0">
+      <table>
+        <tr><th>Метод</th><th>Когда подходит</th><th>Сильная сторона</th><th>Слабая сторона</th></tr>
+        <tr><td><b>Позаказный</b></td><td>уникальные и штучные заказы</td><td>точная себестоимость заказа</td><td>много бумаг</td></tr>
+        <tr><td><b>Попередельный</b></td><td>массовое производство по стадиям</td><td>видна стоимость каждой стадии</td><td>только средние величины</td></tr>
+        <tr><td><b>Нормативный, стандарт-кост</b></td><td>повторяющиеся операции</td><td>быстро видны отклонения</td><td>нормы надо обновлять</td></tr>
+        <tr><td><b>Директ-костинг</b></td><td>решения о цене и объёме</td><td>виден маржинальный доход</td><td>не для внешней отчётности</td></tr>
+        <tr><td><b>ABC</b></td><td>много накладных и разных изделий</td><td>накладные по причинам</td><td>дорого настраивать</td></tr>
+        <tr><td><b>Таргет-костинг</b></td><td>новый товар на рынке с конкуренцией</td><td>идём от цены покупателя</td><td>нужна команда и время</td></tr>
+        <tr><td><b>Кайдзен-костинг</b></td><td>уже налаженное производство</td><td>постоянное снижение затрат</td><td>эффект растёт медленно</td></tr>
+      </table>
+    </div>
+    <div class="owl-tip"><svg><use href="#owl"/></svg><p><em>Главный совет</em>Метод выбирают не по моде, а по вопросу, на который руководителю нужен ответ.</p></div>
+  </section>
+
+  <!-- 24. Итог -->
+  <section class="slide" data-title="Итог: храм построен" data-sec="7" data-scene="temple">
+    <h1 style="text-align:center">Итог: храм себестоимости построен</h1>
+    <div class="stage3d grow" data-holder><div class="fallback">Храм на шести колоннах</div></div>
+    <div style="display:grid; grid-template-columns:repeat(6,1fr); gap:12px">
+      <div class="card" data-in style="--i:0"><h3 style="font-size:21px">I. Затраты</h3><p style="font-size:18px">раскладываем по признакам под свой вопрос</p></div>
+      <div class="card" data-in style="--i:1"><h3 style="font-size:21px">II. Счета</h3><p style="font-size:18px">2010 · 2310 · 2510 в продукт, 94xx — в период</p></div>
+      <div class="card" data-in style="--i:2"><h3 style="font-size:21px">III. Материалы</h3><p style="font-size:18px">документ + метод оценки: ФИФО или средняя</p></div>
+      <div class="card" data-in style="--i:3"><h3 style="font-size:21px">IV. Труд</h3><p style="font-size:18px">сдельно или повременно, плюс соцналог</p></div>
+      <div class="card" data-in style="--i:4"><h3 style="font-size:21px">V. Накладные</h3><p style="font-size:18px">делим по базе — выбор базы важен</p></div>
+      <div class="card" data-in style="--i:5"><h3 style="font-size:21px">VI. Методы</h3><p style="font-size:18px">выбираем под задачу и производство</p></div>
+    </div>
+  </section>
+
+  <!-- 25. Викторина -->
+  <section class="slide" data-title="Испытание Оракула (вопросы)" data-sec="7">
+    <h1>Испытание Оракула <small>Шесть вопросов — по одному на каждую колонну. Отвечает вся аудитория!</small></h1>
+    <div class="body">
+      <div class="col w60">
+        <div class="quiz-top"><div class="dots" id="quiz-dots"></div><div class="btn-row"><button class="choice" id="quiz-next">Следующий вопрос</button></div></div>
+        <div id="quiz-q"></div>
+        <div id="quiz-options"></div>
+        <div id="quiz-why"></div>
+      </div>
+      <div class="col w40" style="align-items:center; justify-content:center">
+        <svg class="wreath" viewBox="0 0 330 330" id="quiz-wreath"></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- 26. Спасибо -->
+  <section class="slide thanks" data-title="Спасибо за внимание" data-sec="7">
+    <div class="wreath-box">
+      <svg viewBox="0 0 640 500" id="thanks-wreath"></svg>
+      <div style="position:relative">
+        <h1 style="font-size:56px">Спасибо<br>за внимание!</h1>
+        <p style="font-size:30px; margin-top:10px">Ваши вопросы?</p>
+      </div>
+    </div>
+    <p style="font:400 28px var(--serif); color:var(--terra)">Μέτρον ἄριστον — «Мера лучше всего»</p>
+    <p style="color:var(--muted); font-size:20px">изречение Клеобула из Линда, одного из семи мудрецов Греции</p>
+  </section>
+
+  </main>
+
+  <nav id="nav">
+    <button id="btn-prev" aria-label="Назад">←</button>
+    <button id="btn-next" aria-label="Вперёд">→</button>
+    <div id="progress"><i></i></div>
+    <span id="counter"></span>
+    <button id="btn-menu">Слайды</button>
+    <button id="btn-full" aria-label="Весь экран">⛶</button>
+  </nav>
+
+  <div id="menu" hidden>
+    <h2>Все слайды</h2>
+    <div id="menu-grid"></div>
+  </div>
+
+  <div class="meander bottom"></div>
+</div>
+</div>
+
+<script src="../vendor/three/three.min.js"></script>
+<script src="scenes.js"></script>
+<script src="deck.js"></script>
+</body>
+</html>
